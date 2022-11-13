@@ -1,0 +1,1 @@
+Close any issue, within 24 hr.
